@@ -1,87 +1,66 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
-  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        spice: {
-          red: '#B22222',
-          'red-light': '#D14545',
-          'red-dark': '#8B1A1A',
-        },
-        turmeric: {
-          DEFAULT: '#F4B400',
-          light: '#FFD24D',
-          dark: '#C89B00',
-        },
-        earth: {
-          DEFAULT: '#6B4226',
-          light: '#8B5A3C',
-          dark: '#4A2D1A',
-        },
-        // Logo-inspired dark forest green
-        fresh: {
-          DEFAULT: '#1B6B35',
-          light: '#2E7D32',
-          dark: '#0F4020',
-        },
-        cream: '#FFF8F0',
-        // Logo gold/olive accent
-        gold: {
-          DEFAULT: '#B8960C',
-          light: '#D4AF37',
-          dark: '#8B7000',
-        },
-        // Deep forest green from logo badge
         forest: {
-          DEFAULT: '#1A3D1F',
-          light: '#2A5C30',
-          dark: '#0D2010',
+          50: '#EAF1EE',
+          100: '#D2E3DC',
+          200: '#A7C7B8',
+          300: '#74A691',
+          400: '#4A8469',
+          500: '#2E6A4F',
+          600: '#1F5340',
+          700: '#12322B',
+          800: '#0C2520',
+          900: '#081815',
+        },
+        cream: {
+          50: '#FBFAF4',
+          100: '#F6F2E4',
+          200: '#F3E9D7',
+          300: '#EADFC2',
+          400: '#DCC9A0',
+          500: '#C9B07C',
+        },
+        spice: {
+          400: '#E2574A',
+          500: '#C0392B',
+          600: '#A52A1E',
+          700: '#8B1F15',
+        },
+        gold: {
+          400: '#F4B400',
+          500: '#E0A100',
+          600: '#C28A00',
         },
       },
       fontFamily: {
-        heading: ['Poppins', 'sans-serif'],
-        body: ['Montserrat', 'sans-serif'],
-        sans: ['Montserrat', 'sans-serif'],
+        heading: ['"Cormorant Garamond"', 'serif'],
+        body: ['Poppins', 'sans-serif'],
       },
-      animation: {
-        'float-slow': 'float 6s ease-in-out infinite',
-        'float-medium': 'float 4s ease-in-out infinite',
-        'spin-slow': 'spin 20s linear infinite',
-        shimmer: 'shimmer 2s linear infinite',
-        'fade-in': 'fadeIn 0.8s ease-out forwards',
-        'slide-up': 'slideUp 0.6s ease-out forwards',
+      letterSpacing: {
+        widest: '0.2em',
       },
       keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
-          '50%': { transform: 'translateY(-20px) rotate(10deg)' },
+        marquee: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
         },
-        shimmer: {
-          '0%': { backgroundPosition: '-1000px 0' },
-          '100%': { backgroundPosition: '1000px 0' },
-        },
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        slideUp: {
-          '0%': { opacity: '0', transform: 'translateY(30px)' },
+        fadeUp: {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
+        slideIn: {
+          '0%': { opacity: '0', transform: 'scale(1.05)' },
+          '100%': { opacity: '1', transform: 'scale(1)' },
+        },
       },
-      boxShadow: {
-        'soft': '0 4px 20px rgba(27, 61, 31, 0.08)',
-        'soft-lg': '0 8px 40px rgba(27, 61, 31, 0.14)',
-        'glass': '0 8px 32px rgba(27, 107, 53, 0.08)',
-        'gold': '0 4px 20px rgba(184, 150, 12, 0.28)',
-      },
-      backgroundImage: {
-        'gradient-spice': 'linear-gradient(135deg, #B22222 0%, #8B1A1A 100%)',
-        'gradient-forest': 'linear-gradient(135deg, #1A3D1F 0%, #0D2010 100%)',
-        'gradient-gold': 'linear-gradient(135deg, #B8960C 0%, #D4AF37 100%)',
-        'gradient-cream': 'linear-gradient(180deg, #FFF8F0 0%, #FFFFFF 100%)',
+      animation: {
+        marquee: 'marquee 22s linear infinite',
+        fadeUp: 'fadeUp 0.7s ease-out both',
+        slideIn: 'slideIn 1s ease-out both',
       },
     },
   },
